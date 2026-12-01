@@ -4,8 +4,35 @@
 #+filetags: :inbox:
 #+startup: overview
 
+* NoteSweet Documents Rundown from Claude
+** Technical docs (for you and Claude Code)
+
+docs/01-product-brief.md: principles, Beta 1 scope, and six success criteria.
+docs/02-tech-stack.md: every stack choice with a short decision record.
+docs/03-architecture.md: the Rust/TypeScript split, data flow, index schema, and repo layout.
+docs/04-syntax-and-inference-spec.md: the file format, the rules for line kinds and group shapes, and a worked example.
+docs/05-roadmap.md: milestones M0–M8, each with acceptance checks.
+CLAUDE.md: a short starter file for the repo.
+
+** Your guides
+
+human/A-working-with-claude-code.md: the working method, checked against the current Claude Code docs.
+human/B-doom-emacs-setup.md: modules, a claude-code-ide config under a custom SPC e prefix, a rubric for choosing it or plain vterm, and key tables.
+human/C-milestone-playbook.md: for each milestone, your steps, prompts to paste, what to check and review, and one Claude Code technique and one Emacs skill to practice.
+
+** Design calls I made that you should know about:
+
+A ledger alongside the notes. Confirmed links, “not a task” corrections and board order live in small plain-text files inside the vault. The search index stays disposable and rebuildable.
+Four permitted writes. The app changes a note file only on your gesture: a task’s state marker, a done-date stamp, a hidden anchor on lines the ledger points to, or an explicit marker when you accept a chip.
+Shelves are folders. Moving a topic to another shelf is a file move.
+The inference engine comes first (M1), before any UI. It runs as a command-line tool on your real notes.
+
 * TODO Set up GitHub Codespace for org notes
-** TODO 1. Add the devcontainer files to the org repo
+** DONE 1. Add the devcontainer files to the org repo
+CLOSED: [2026-11-16 Mon 19:31]
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-16 Mon 19:31]
+:END:
 On the laptop, in the =org-mode= repo, create two files.
 
 =.devcontainer/devcontainer.json=
@@ -27,7 +54,7 @@ On the laptop, in the =org-mode= repo, create two files.
 
 =.devcontainer/setup.sh=
 #+begin_src bash
-#!/usr/bin/env bash
+#!/USR/BIN/ENV bash
 set -eu
 
 # Emacs (terminal build) plus the tools Doom expects
@@ -223,3 +250,54 @@ Replace `DOOM-CONFIG-REPO` with wherever your Doom config lives. If it isn't in 
 - When you open the LaunchControl node and press `SPC n r b`, the panel searches your roam files for its title and aliases appearing as plain text with no link. It lists those spots under "Unlinked References."
 - From there, jump to a spot and turn it into a real link by selecting the text, then `SPC n r i`.
 - This needs ripgrep with PCRE2 support. Homebrew's `rg` includes it.
+
+
+**Here are 30 challenges across your three styles, plus sound-source and structure challenges that work for any of them. None of them involve recording or **field recording**. I also saved the list to this project as `song-challenge-deck.md`.**
+
+## 🎛️ Sound source
+1. Prophet-5 V presets only
+2. Drift only
+3. Meld only
+4. Operator only (FM day)
+5. Wavetable only
+6. One preset for every part. Only octave and the Vibe macros change
+7. Resample day: bounce your first loop, then build everything else by chopping it in Simpler
+8. Electric, Tension and Collision only (instruments that model real ones)
+
+---
+
+## 🥁 Drum & bass
+9. 174 BPM. Build breaks only from your hybrid kit, with no classic break samples
+10. Liquid at 172. Electric carries the harmony and rolling hats lead the feel
+11. Dancefloor bass: one bass patch, with all variation coming from macro automation
+12. Halftime at 170, so the drums feel like 85
+13. Two bass sounds max: one sub, one mid
+14. DJ-ready: a 32-bar drums-only intro and outro
+
+---
+
+## 🎸 Punk-shoegaze / vocal beds
+15. Vocal bed: verse/chorus/verse/chorus/bridge/chorus with no lead synth, leaving room for a sung melody
+16. Wall of sound: 3 stacked pads with Drive up, drums tight and dry
+17. Punk tempo: 160+ BPM, straight 8ths, under 2 minutes
+18. Bass as guitar: distorted bass driving root-note 8ths
+19. Cold synth-pop: 100–115 BPM, sequenced mono bass, hard snare on 2 and 4
+20. Two chords for the whole song, in a minor key
+
+---
+
+## 🏠 Retro-modern house
+21. 122 BPM with a vintage drum-machine kit and a modern sub
+22. One chord stab, transposed, taken from your Lupine Chord Sets
+23. Piano house: an electric piano carries all the harmony
+24. Filter house: one loop, and filter automation is the whole arrangement
+25. Swung 16ths (~58%) with an organ bass
+
+---
+
+## 🧩 Structure & theory
+26. 4 tracks total, drums included
+27. No chord changes, so all the interest comes from rhythm and texture
+28. Bassline first, nothing else until it grooves
+29. 6/8 or 3/4 time
+30. Random key and BPM: roll for both before you start (key 1–12, BPM 80–175)

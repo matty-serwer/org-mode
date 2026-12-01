@@ -1,8 +1,17 @@
 {
   "name": "org-notes",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
   "onCreateCommand": "bash .devcontainer/setup.sh",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
   "customizations": {
+    "codespaces": {
+      "repositories": {
+        "matty-serwer/emacs-config": { "permissions": { "contents": "write" } }
+      }
+    },
     "vscode": {
       "settings": {
         "terminal.integrated.macOptionIsMeta": true,
